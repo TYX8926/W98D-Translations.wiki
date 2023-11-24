@@ -1,6 +1,6 @@
-# Welcome to the Windows 98 Dies Translations wiki!
+# Windows 98 Dies Translations wiki
 
-This wiki will show you how to help translate the captions for Windows 98 Dies and how you can get it submitted.
+Welcome! This wiki will show you how to help translate the captions for Windows 98 Dies and how you can get it submitted.
 It's pretty straightforward; once you finish some prerequisites, you'll be able to start translating!
 
 ## Getting started
