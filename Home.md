@@ -13,6 +13,8 @@ Any software that allows you to edit subtitle files should work. I use a really 
 ### Step 2: Download the subtitle file of your choosing
 Go to the main branch of the repository and download the subtitle file of your choosing.
 
+![image](https://github.com/TYX8926/W98D-Translations/assets/139226237/a7341026-c11b-4df9-8867-a7f16c001776)
+
 ### Step 3: Start translating!
 Just simply change the original texts to your translated ones. Once you finish, you can upload it on this issue thread.
 
