@@ -16,6 +16,6 @@ Go to the main branch of the repository and download the subtitle file of your c
 ![image](https://github.com/TYX8926/W98D-Translations/assets/139226237/a7341026-c11b-4df9-8867-a7f16c001776)
 
 ### Step 3: Start translating!
-Just simply change the original texts to your translated ones. Once you finish, you can upload it on issue thread https://github.com/TYX8926/W98D-Translations/issues/2.
+Just simply change the original texts to your translated ones. Once you finish, you can upload it on [this](https://github.com/TYX8926/W98D-Translations/issues/2) issue thread.
 
 Have fun!
