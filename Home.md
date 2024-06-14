@@ -6,7 +6,9 @@ It's pretty straightforward; once you finish some prerequisites, you'll be able 
 ## Getting started
 
 ### Step 1: Download a subtitle editing software
-Any software that allows you to edit subtitle files should work. I use a really good subtitle editing tool called [Subtitle Edit](https://www.nikse.dk/subtitleedit) that works well for stuff like this, though it only works on Windows.
+Any software that allows you to edit subtitle files should work. I use a really good subtitle editing tool called [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) that works well for stuff like this, though it only works on Windows.
+
+![image](https://github.com/TYX8926/W98D-Translations/assets/139226237/ea98cb04-b88a-406e-8d3f-37207d6dab68)
 
 ### Step 2: Download the subtitle file of your choosing
 Go to the main branch of the repository and download the subtitle file of your choosing.
